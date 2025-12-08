@@ -41,7 +41,7 @@ export default function PrivacyPolicy() {
       <h2>4. Data Sharing</h2>
       <p>We do not sell or rent user data to third parties.</p>
 
-      <h2>5. Children’s Privacy</h2>
+      <h2>5. Children's Privacy</h2>
       <p>This app is not intended for children under 13.</p>
 
       <h2>6. Contact Us</h2>
