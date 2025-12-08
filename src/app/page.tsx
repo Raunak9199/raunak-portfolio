@@ -170,8 +170,8 @@ export default function Portfolio() {
                 <p>
                   I am a software developer with strong experience in{" "}
                   <span className="text-foreground font-medium">
-                    Flutter, Jetpack Compose, Kotlin, Node.js, MongoDB, React
-                    and KMP
+                    Flutter, Jetpack Compose, Kotlin, Node.js, MongoDB, React,
+                    KMP, Firebase
                   </span>
                   .
                 </p>
